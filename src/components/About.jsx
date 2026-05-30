@@ -9,18 +9,19 @@ function About() {
       <div>
         <h1 className="text-3xl font-bold mb-5">About</h1>
         <p>
-          Hello, I'm Akhil, a passionate Web developer with a keen eye for MERN
-          Stack . With a background in IT, I strive to create impactful and
-          visually stunning Software solutions that leave a lasting impression.
+        BCA student and aspiring Full Stack Developer with hands-on experience in web development,and SQL.
+         Passionate about building user-friendly applications, learning new technologies, and solving
+          real-world problems. Currently focused on
+         enhancing software development skills through projects, internships, and continuous learning.
         </p>
         <br />
         <h1 className="text-green-600 font-semibold text-xl">
-          Education & Training
+          Education
         </h1>
         <span>
-          [Degree/Certification], [Institution], [Year] [Degree/Certification],
-          [Institution], [Year] [Relevant Course], [Platform/Institution],
-          [Year]
+        Pursuing a Bachelor of Computer Applications (BCA) from SHEAT Group of Institutions, Varanasi.
+         Building a strong foundation in software development, web technologies, programming, and problem-solving while 
+        working on practical projects and internships to enhance technical skills and industry readiness.
         </span>
         <br />
         <br />
@@ -28,10 +29,8 @@ function About() {
           Skills & Expertise
         </h1>
         <span>
-          Proficient in [Programming Languages] Experienced with [Software
-          Tools/Technologies] Strong grasp of [Design Principles/Concepts]
-          Excellent problem-solving skills Effective communicator and
-          collaborator
+        Full-Stack Web Development, HTML, CSS, JavaScript, React.js, Node.js, Git & GitHub, Responsive Web
+         Design, Problem Solving, Team Collaboration, Communication, and Basic Software Development Practices
         </span>
         <br />
         <br />
@@ -39,20 +38,18 @@ function About() {
           Professional Experience
         </h1>
         <span>
-          [Job Title], [Company/Organization], [Dates] [Brief description of
-          responsibilities and achievements] [Job Title],
-          [Company/Organization], [Dates] [Brief description of responsibilities
-          and achievements] [Freelance/Contract Work], [Client/Organization],
-          [Dates] [Brief description of projects and contributions]
+        Full-Stack Web Development, HTML, CSS, JavaScript, React.js, Node.js, Git & GitHub, Responsive Web Design,
+         Problem Solving, Team Collaboration, Communication, and Basic Software Development Practices
         </span>
         <br />
         <br />
         <h1 className="text-green-600 font-semibold text-xl">
-          Achievements & Awards
+          Achievements
         </h1>
         <span>
-          [Award/Recognition], [Organization/Institution], [Year] [Achievement],
-          [Organization/Platform], [Year]
+        Completed a 4-week AICTE Virtual Internship in Full Stack Development, where I gained hands-on experience 
+        in web development, software development practices, team collaboration, project management, and professional
+         communication. Worked on practical tasks and learned industry-relevant skills for building and managing software applications.
         </span>
         <br />
         <br />
@@ -60,12 +57,10 @@ function About() {
           Mission Statement
         </h1>
         <p>
-          My mission is to leverage my skills and creativity to deliver
-          innovative [Your Field] solutions that exceed client expectations and
-          contribute positively to the digital landscape. I am committed to
-          continuous learning and growth, always seeking new challenges and
-          opportunities to expand my horizons.
-        </p>
+        My mission is to leverage technology to solve real-world problems, build innovative and impactful digital 
+        solutions, and create applications that make people's lives easier. As a Full-Stack Developer, I aim to 
+        continuously expand my expertise in software development while exploring Cybersecurity to contribute to a safer
+         and more secure digital world. Through continuous learning, innovation, and dedication, I strive to make a meaningful impact in the technology industry.        </p>
       </div>
     </div>
   );

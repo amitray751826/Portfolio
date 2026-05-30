@@ -1,5 +1,4 @@
 import React from "react";
-import java from "../../public/java.png";
 import python from "../../public/python.webp";
 import mongoDB from "../../public/mongodb.jpg";
 import express from "../../public/express.png";
@@ -31,11 +30,6 @@ function PortFolio() {
       id: 5,
       logo: python,
       name: "Python",
-    },
-    {
-      id: 6,
-      logo: java,
-      name: "Java",
     },
   ];
   return (

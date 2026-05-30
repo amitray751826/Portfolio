@@ -23,7 +23,7 @@ function Home() {
       >
         <div className="flex flex-col md:flex-row">
           <div className="md:w-1/2 mt-12 md:mt-24 space-y-2 order-2 md:order-1">
-            <span className="text-xl">Welcome In My Feed</span>
+            <span className="text-xl">Welcomde to My feed </span>
             <div className="flex space-x-1 text-2xl md:text-4xl">
               <h1>Hello, I'm a</h1>
               {/* <span >Developer</span> */}
@@ -37,11 +37,11 @@ function Home() {
             </div>
             <br />
             <p className="text-sm md:text-md text-justify">
-              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-              Quisquam, recusandae consequatur. Accusamus sint libero eligendi
-              laborum fuga repudiandae? Asperiores tempore eos animi dolores
-              corrupti! Sint quos, mollitia architecto aliquam nesciunt, optio
-              cum delectus sit voluptatum aut ratione quaerat veniam aperiam!
+            My name is Amit Ray. I am currently pursuing BCA. I have knowledge
+of programming languages like C, C++, Java, Python, HTML, CSS, and basic DBMS concepts. I am interested in
+internships and apprenticeships because I want practical industry experience and want to improve my technical and
+communication skills. I am a quick learner, hardworking, and always ready to learn new technologies. My goal is to
+build a successful career in the IT industry.
             </p>
             <br />
             {/* social media icons */}
